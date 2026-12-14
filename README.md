@@ -3,7 +3,7 @@
 *Magiske mattegåter hver dag* (magic math puzzles every day).
 
 A small web app with daily math puzzles for children. Every day each child gets a set of
-puzzles in a row (3 a day up to week 44 of 2026, 6 a day from week 45), types the answers, and
+puzzles in a row (3 a day up to week 44 of 2026, 6 a day in weeks 45–50, 10 a day from week 51), types the answers, and
 earns stars. The app itself speaks Norwegian; code and documentation are in English.
 
 ## Getting started
@@ -38,7 +38,7 @@ npm run dev
 
    The limits are `MAX_ATTEMPTS` and `starsForAttempt` in `src/domain/scoring.ts`.
 
-4. After the last puzzle the child sees the day's stars (3 per puzzle, so out of 9 or 18) and a
+4. After the last puzzle the child sees the day's stars (3 per puzzle, so out of 9, 18 or 30) and a
    week overview.
 
 Answers are forgiving: spaces and upper/lower case are ignored, `20,25` and `20.25` are the

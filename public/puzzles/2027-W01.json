@@ -1,0 +1,807 @@
+{
+  "week": "2027-W01",
+  "puzzlesPerDay": 10,
+  "days": {
+    "2027-01-04": {
+      "simo": [
+        {
+          "question": "Hva er 3 · 4?",
+          "answer": 12,
+          "explanation": "3 · 4 = 12. Tips: 3 · 2 = 6, og det dobbelte er 12."
+        },
+        {
+          "question": "Hvilket tall mangler? 5 · ? = 45",
+          "answer": 9,
+          "explanation": "5 · 9 = 45, så tallet som mangler er 9."
+        },
+        {
+          "question": "Hva er 12 : 4?",
+          "answer": 3,
+          "explanation": "4 · 3 = 12, så 12 : 4 = 3."
+        },
+        {
+          "question": "Hva er 524 + 504?",
+          "answer": 1028,
+          "explanation": "524 + 500 = 1024, og 1024 + 4 = 1028."
+        },
+        {
+          "question": "Hva er 500 − 336?",
+          "answer": 164,
+          "explanation": "500 − 300 = 200, og 200 − 36 = 164."
+        },
+        {
+          "question": "Hva er 21 · 6?",
+          "answer": 126,
+          "explanation": "20 · 6 = 120 og 1 · 6 = 6. 120 + 6 = 126."
+        },
+        {
+          "question": "Hvor mange desiliter er 5 liter?",
+          "answer": 50,
+          "unit": "dl",
+          "explanation": "1 liter = 10 dl, så 5 liter = 50 dl."
+        },
+        {
+          "question": "Klokka er 11.15. Skolekonserten varer i 70 minutter. Når slutter skolekonserten?",
+          "answer": "12.25",
+          "accept": [
+            "12:25"
+          ],
+          "explanation": "Fra 11.15 til 12.00 er det 45 minutter. 70 − 45 = 25 minutter til, så det blir 12.25."
+        },
+        {
+          "question": "4 barn deler 24 blyanter likt. Hvor mange får hvert barn?",
+          "answer": 6,
+          "explanation": "24 : 4 = 6, fordi 4 · 6 = 24."
+        },
+        {
+          "question": "Rund av 3117 til nærmeste hundrer.",
+          "answer": 3100,
+          "explanation": "De to siste sifrene er 17, og under 50 runder ned. Det blir 3100."
+        }
+      ],
+      "aurora": [
+        {
+          "question": "Regn ut: 1/2 + 2/5",
+          "answer": "9/10",
+          "input": "text",
+          "explanation": "Felles nevner 10: 1/2 = 5/10 og 2/5 = 4/10. 5/10 + 4/10 = 9/10."
+        },
+        {
+          "question": "Hva er 4/5 av 65?",
+          "answer": 52,
+          "explanation": "1/5 av 65 er 13. Da er 4/5 lik 4 · 13 = 52."
+        },
+        {
+          "question": "Hva er 25 % av 160?",
+          "answer": 40,
+          "explanation": "25 % er en firedel. 160 · 25 : 100 = 40."
+        },
+        {
+          "question": "Regn ut: −15 + 25",
+          "answer": 10,
+          "explanation": "Start på −15 og gå 25 steg opp på tallinja. Da havner du på 10."
+        },
+        {
+          "question": "Regn ut: (9 + 4) · 6",
+          "answer": 78,
+          "explanation": "Parentes først: 9 + 4 = 13. Så 13 · 6 = 78."
+        },
+        {
+          "question": "Løs likningen: x : 7 = 5",
+          "answer": 35,
+          "explanation": "Gang begge sider med 7: x = 5 · 7 = 35."
+        },
+        {
+          "question": "Skriv 3/4 som desimaltall.",
+          "answer": "0,75",
+          "accept": [
+            "3/4"
+          ],
+          "explanation": "Gang teller og nevner med 25: 3/4 = 75/100 = 0,75."
+        },
+        {
+          "question": "Etter nyttår kjøper Aurora 6 like gaver. De koster 96 kr til sammen. Hva koster én gave?",
+          "answer": 16,
+          "unit": "kr",
+          "explanation": "96 : 6 = 16 kr."
+        },
+        {
+          "question": "En eske er 4 dm lang, 6 dm bred og 2 dm høy. Hva er volumet?",
+          "answer": 48,
+          "unit": "dm³",
+          "explanation": "Volum = lengde · bredde · høyde = 4 · 6 · 2 = 48 dm³."
+        },
+        {
+          "question": "Hvilket tall kommer etter? 2, 4, 8, 16, ?",
+          "answer": 32,
+          "explanation": "Hvert tall er 2 ganger det forrige. 16 · 2 = 32."
+        }
+      ]
+    },
+    "2027-01-05": {
+      "simo": [
+        {
+          "question": "Hva er 5 · 6?",
+          "answer": 30,
+          "explanation": "5 · 6 = 30. Tips: 5 · 5 = 25, og 25 + 5 = 30."
+        },
+        {
+          "question": "Hvilket tall mangler? 8 · ? = 56",
+          "answer": 7,
+          "explanation": "8 · 7 = 56, så tallet som mangler er 7."
+        },
+        {
+          "question": "Hva er 56 : 7?",
+          "answer": 8,
+          "explanation": "7 · 8 = 56, så 56 : 7 = 8."
+        },
+        {
+          "question": "Hva er 579 + 277?",
+          "answer": 856,
+          "explanation": "579 + 200 = 779, og 779 + 77 = 856."
+        },
+        {
+          "question": "Hva er 1000 − 784?",
+          "answer": 216,
+          "explanation": "1000 − 700 = 300, og 300 − 84 = 216."
+        },
+        {
+          "question": "Hva er 18 · 5?",
+          "answer": 90,
+          "explanation": "10 · 5 = 50 og 8 · 5 = 40. 50 + 40 = 90."
+        },
+        {
+          "question": "Hvor mange gram er 7 kilo?",
+          "answer": 7000,
+          "unit": "g",
+          "explanation": "1 kg = 1000 g, så 7 kg = 7000 g."
+        },
+        {
+          "question": "Klokka er 11.15. Skolekonserten varer i 35 minutter. Når slutter skolekonserten?",
+          "answer": "11.50",
+          "accept": [
+            "11:50"
+          ],
+          "explanation": "11.15 + 35 minutter = 11.50."
+        },
+        {
+          "question": "6 barn deler 54 ark likt. Hvor mange får hvert barn?",
+          "answer": 9,
+          "explanation": "54 : 6 = 9, fordi 6 · 9 = 54."
+        },
+        {
+          "question": "Rund av 911 til nærmeste tier.",
+          "answer": 910,
+          "explanation": "Enersifferet er 1, og 0–4 runder ned. Det blir 910."
+        }
+      ],
+      "aurora": [
+        {
+          "question": "Regn ut: 2/5 + 9/10",
+          "answer": "13/10",
+          "input": "text",
+          "explanation": "Felles nevner 10: 2/5 = 4/10 og 9/10 = 9/10. 4/10 + 9/10 = 13/10."
+        },
+        {
+          "question": "Hva er 2/3 av 12?",
+          "answer": 8,
+          "explanation": "1/3 av 12 er 4. Da er 2/3 lik 2 · 4 = 8."
+        },
+        {
+          "question": "Hva er 40 % av 580?",
+          "answer": 232,
+          "explanation": "10 % av 580 er 58, så 40 % er 4 · 58 = 232."
+        },
+        {
+          "question": "Regn ut: (−7) · 7",
+          "answer": -49,
+          "explanation": "Minus ganger pluss blir minus: 7 · 7 = 49, så svaret er −49."
+        },
+        {
+          "question": "Regn ut: 3 + 6 · 2²",
+          "answer": 27,
+          "explanation": "Potens først: 2² = 4. Så gange: 6 · 4 = 24. Til slutt 3 + 24 = 27."
+        },
+        {
+          "question": "Løs likningen: 9x + 27 = 126",
+          "answer": 11,
+          "explanation": "Trekk fra 27: 9x = 99. Del på 9: x = 11."
+        },
+        {
+          "question": "Regn ut: 3,2 · 9",
+          "answer": "28,8",
+          "explanation": "Regn uten komma: 32 · 9 = 288. Det var én desimal, så svaret er 28,8."
+        },
+        {
+          "question": "Saft og vann blandes i forholdet 2 : 5. Hvor mange dl saft trengs for 28 dl ferdig drikke?",
+          "answer": 8,
+          "unit": "dl",
+          "explanation": "2 + 5 = 7 deler. 28 : 7 = 4 dl per del. Saften er 2 deler: 8 dl."
+        },
+        {
+          "question": "To vinkler i en trekant er 72° og 77°. Hvor stor er den tredje vinkelen?",
+          "answer": 31,
+          "unit": "°",
+          "explanation": "Vinklene i en trekant er til sammen 180°. 180 − 72 − 77 = 31°."
+        },
+        {
+          "question": "Hva er gjennomsnittet av 20, 13, 8, 6 og 3?",
+          "answer": 10,
+          "explanation": "Summen er 50. Det er 5 tall: 50 : 5 = 10."
+        }
+      ]
+    },
+    "2027-01-06": {
+      "simo": [
+        {
+          "question": "Hvilket tall mangler? 5 · ? = 30",
+          "answer": 6,
+          "explanation": "5 · 6 = 30, så tallet som mangler er 6."
+        },
+        {
+          "question": "Hva er 21 : 3?",
+          "answer": 7,
+          "explanation": "3 · 7 = 21, så 21 : 3 = 7."
+        },
+        {
+          "question": "Hva er 378 + 344?",
+          "answer": 722,
+          "explanation": "378 + 300 = 678, og 678 + 44 = 722."
+        },
+        {
+          "question": "Hva er 700 − 246?",
+          "answer": 454,
+          "explanation": "700 − 200 = 500, og 500 − 46 = 454."
+        },
+        {
+          "question": "Hva er 32 · 6?",
+          "answer": 192,
+          "explanation": "30 · 6 = 180 og 2 · 6 = 12. 180 + 12 = 192."
+        },
+        {
+          "question": "Hvor mange meter er 3 kilometer?",
+          "answer": 3000,
+          "unit": "m",
+          "explanation": "1 km = 1000 m, så 3 km = 3000 m."
+        },
+        {
+          "question": "Klokka er 17.15. Skolekonserten varer i 85 minutter. Når slutter skolekonserten?",
+          "answer": "18.40",
+          "accept": [
+            "18:40"
+          ],
+          "explanation": "Fra 17.15 til 18.00 er det 45 minutter. 85 − 45 = 40 minutter til, så det blir 18.40."
+        },
+        {
+          "question": "En matboks koster 129 kr. Hvor mye koster 5 stykker?",
+          "answer": 645,
+          "unit": "kr",
+          "explanation": "5 · 129: 5 · 120 = 600 og 5 · 9 = 45. Til sammen 645 kr."
+        },
+        {
+          "question": "3 barn deler 27 blyanter likt. Hvor mange får hvert barn?",
+          "answer": 9,
+          "explanation": "27 : 3 = 9, fordi 3 · 9 = 27."
+        },
+        {
+          "question": "Simo tenker på et tall. Han legger til 6 og får 32. Hvilket tall tenkte han på?",
+          "answer": 26,
+          "explanation": "Gå baklengs: 32 − 6 = 26."
+        }
+      ],
+      "aurora": [
+        {
+          "question": "Regn ut: 1/2 + 1/3",
+          "answer": "5/6",
+          "input": "text",
+          "explanation": "Felles nevner 6: 1/2 = 3/6 og 1/3 = 2/6. 3/6 + 2/6 = 5/6."
+        },
+        {
+          "question": "Hva er 3/8 av 72?",
+          "answer": 27,
+          "explanation": "1/8 av 72 er 9. Da er 3/8 lik 3 · 9 = 27."
+        },
+        {
+          "question": "Hva er 75 % av 180?",
+          "answer": 135,
+          "explanation": "75 % er tre firedeler. 180 · 75 : 100 = 135."
+        },
+        {
+          "question": "Om morgenen var det −4 °C. Utover dagen ble det 12 grader kaldere. Hvor kaldt ble det?",
+          "answer": -16,
+          "unit": "°C",
+          "explanation": "−4 − 12 = −16. Det ble 16 minusgrader."
+        },
+        {
+          "question": "Regn ut: 61 − 4 · 9",
+          "answer": 25,
+          "explanation": "Gange før minus: 4 · 9 = 36. Så 61 − 36 = 25."
+        },
+        {
+          "question": "Løs likningen: x : 3 = 9",
+          "answer": 27,
+          "explanation": "Gang begge sider med 3: x = 9 · 3 = 27."
+        },
+        {
+          "question": "Regn ut: 6,06 + 6,44",
+          "answer": "12,5",
+          "explanation": "Sett kommaene under hverandre: 6,06 + 6,44 = 12,5."
+        },
+        {
+          "question": "En linjal koster 1040 kr. På salg er prisen satt ned med 40 %. Hva koster den nå?",
+          "answer": 624,
+          "unit": "kr",
+          "explanation": "40 % av 1040 er 416. 1040 − 416 = 624 kr."
+        },
+        {
+          "question": "To vinkler i en trekant er 53° og 66°. Hvor stor er den tredje vinkelen?",
+          "answer": 61,
+          "unit": "°",
+          "explanation": "Vinklene i en trekant er til sammen 180°. 180 − 53 − 66 = 61°."
+        },
+        {
+          "question": "Hva er det minste tallet (større enn 0) som både 6 og 10 går opp i?",
+          "answer": 30,
+          "explanation": "10-gangen: 10, 20, 30. 30 er det første tallet som 6 også går opp i."
+        }
+      ]
+    },
+    "2027-01-07": {
+      "simo": [
+        {
+          "question": "Hva er 4 · 5?",
+          "answer": 20,
+          "explanation": "4 · 5 = 20. Tips: 4 · 10 = 40, og halvparten er 20."
+        },
+        {
+          "question": "Hvilket tall mangler? 4 · ? = 12",
+          "answer": 3,
+          "explanation": "4 · 3 = 12, så tallet som mangler er 3."
+        },
+        {
+          "question": "Hva er 27 : 9?",
+          "answer": 3,
+          "explanation": "9 · 3 = 27, så 27 : 9 = 3."
+        },
+        {
+          "question": "Hva er 605 + 157?",
+          "answer": 762,
+          "explanation": "605 + 100 = 705, og 705 + 57 = 762."
+        },
+        {
+          "question": "Hva er 578 − 330?",
+          "answer": 248,
+          "explanation": "578 − 300 = 278, og 278 − 30 = 248."
+        },
+        {
+          "question": "Hva er 48 · 8?",
+          "answer": 384,
+          "explanation": "40 · 8 = 320 og 8 · 8 = 64. 320 + 64 = 384."
+        },
+        {
+          "question": "Klokka er 14.30. Skidagen varer i 55 minutter. Når slutter skidagen?",
+          "answer": "15.25",
+          "accept": [
+            "15:25"
+          ],
+          "explanation": "Fra 14.30 til 15.00 er det 30 minutter. 55 − 30 = 25 minutter til, så det blir 15.25."
+        },
+        {
+          "question": "En matboks koster 129 kr. Hvor mye koster 4 stykker?",
+          "answer": 516,
+          "unit": "kr",
+          "explanation": "4 · 129: 4 · 120 = 480 og 4 · 9 = 36. Til sammen 516 kr."
+        },
+        {
+          "question": "Det er 7 pakker med 5 skrivebøker i hver. Hvor mange skrivebøker er det til sammen?",
+          "answer": 35,
+          "explanation": "7 · 5 = 35 skrivebøker."
+        },
+        {
+          "question": "Rund av 7678 til nærmeste hundrer.",
+          "answer": 7700,
+          "explanation": "De to siste sifrene er 78, og 50 eller mer runder opp. Det blir 7700."
+        }
+      ],
+      "aurora": [
+        {
+          "question": "Regn ut: 7/9 − 1/3",
+          "answer": "4/9",
+          "input": "text",
+          "explanation": "Felles nevner 9: 7/9 = 7/9 og 1/3 = 3/9. 7/9 − 3/9 = 4/9."
+        },
+        {
+          "question": "Hva er 3/8 av 40?",
+          "answer": 15,
+          "explanation": "1/8 av 40 er 5. Da er 3/8 lik 3 · 5 = 15."
+        },
+        {
+          "question": "Hva er 20 % av 840?",
+          "answer": 168,
+          "explanation": "10 % av 840 er 84, så 20 % er 2 · 84 = 168."
+        },
+        {
+          "question": "Regn ut: (−8) · 9",
+          "answer": -72,
+          "explanation": "Minus ganger pluss blir minus: 8 · 9 = 72, så svaret er −72."
+        },
+        {
+          "question": "Regn ut: 57 − 9 · 4",
+          "answer": 21,
+          "explanation": "Gange før minus: 9 · 4 = 36. Så 57 − 36 = 21."
+        },
+        {
+          "question": "Løs likningen: 8x + 11 = 107",
+          "answer": 12,
+          "explanation": "Trekk fra 11: 8x = 96. Del på 8: x = 12."
+        },
+        {
+          "question": "Skriv 0,35 som prosent.",
+          "answer": 35,
+          "unit": "%",
+          "explanation": "0,35 = 35/100 = 35 %."
+        },
+        {
+          "question": "Saft og vann blandes i forholdet 3 : 5. Hvor mange dl saft trengs for 56 dl ferdig drikke?",
+          "answer": 21,
+          "unit": "dl",
+          "explanation": "3 + 5 = 8 deler. 56 : 8 = 7 dl per del. Saften er 3 deler: 21 dl."
+        },
+        {
+          "question": "Et rektangel er 20 m langt og 5 m bredt. Hva er omkretsen?",
+          "answer": 50,
+          "unit": "m",
+          "explanation": "Omkrets = 20 + 5 + 20 + 5 = 2 · 25 = 50 m."
+        },
+        {
+          "question": "Hva er gjennomsnittet av 21, 21, 24 og 26?",
+          "answer": 23,
+          "explanation": "Summen er 92. Det er 4 tall: 92 : 4 = 23."
+        }
+      ]
+    },
+    "2027-01-08": {
+      "simo": [
+        {
+          "question": "Hvilket tall mangler? 9 · ? = 45",
+          "answer": 5,
+          "explanation": "9 · 5 = 45, så tallet som mangler er 5."
+        },
+        {
+          "question": "Hva er 45 : 5?",
+          "answer": 9,
+          "explanation": "5 · 9 = 45, så 45 : 5 = 9."
+        },
+        {
+          "question": "Hva er 334 + 117?",
+          "answer": 451,
+          "explanation": "334 + 100 = 434, og 434 + 17 = 451."
+        },
+        {
+          "question": "Hva er 1200 − 368?",
+          "answer": 832,
+          "explanation": "1200 − 300 = 900, og 900 − 68 = 832."
+        },
+        {
+          "question": "Hva er 36 · 5?",
+          "answer": 180,
+          "explanation": "30 · 5 = 150 og 6 · 5 = 30. 150 + 30 = 180."
+        },
+        {
+          "question": "Hvor mange meter er 900 centimeter?",
+          "answer": 9,
+          "unit": "m",
+          "explanation": "100 cm = 1 meter, så 900 cm = 9 meter."
+        },
+        {
+          "question": "Klokka er 17.40. Matteprøven varer i 75 minutter. Når slutter matteprøven?",
+          "answer": "18.55",
+          "accept": [
+            "18:55"
+          ],
+          "explanation": "Fra 17.40 til 18.00 er det 20 minutter. 75 − 20 = 55 minutter til, så det blir 18.55."
+        },
+        {
+          "question": "Simo kjøper en skrivebok til 35 kr og en pakke fargeblyanter til 89 kr. Han betaler med 500 kr. Hvor mye får han igjen?",
+          "answer": 376,
+          "unit": "kr",
+          "explanation": "35 + 89 = 124 kr. 500 − 124 = 376 kr igjen."
+        },
+        {
+          "question": "Det er 5 hyller med 9 bøker i hver. Hvor mange bøker er det til sammen?",
+          "answer": 45,
+          "explanation": "5 · 9 = 45 bøker."
+        },
+        {
+          "question": "Hvilket tall kommer etter? 17, 23, 29, 35, ?",
+          "answer": 41,
+          "explanation": "Tallene øker med 6 hver gang. 35 + 6 = 41."
+        }
+      ],
+      "aurora": [
+        {
+          "question": "Regn ut: 2/3 + 8/9",
+          "answer": "14/9",
+          "input": "text",
+          "explanation": "Felles nevner 9: 2/3 = 6/9 og 8/9 = 8/9. 6/9 + 8/9 = 14/9."
+        },
+        {
+          "question": "Hva er 5/8 av 64?",
+          "answer": 40,
+          "explanation": "1/8 av 64 er 8. Da er 5/8 lik 5 · 8 = 40."
+        },
+        {
+          "question": "Hva er 40 % av 140?",
+          "answer": 56,
+          "explanation": "10 % av 140 er 14, så 40 % er 4 · 14 = 56."
+        },
+        {
+          "question": "Regn ut: −17 + 5",
+          "answer": -12,
+          "explanation": "Start på −17 og gå 5 steg opp på tallinja. Da havner du på −12."
+        },
+        {
+          "question": "Regn ut: 5 + 2 · 3",
+          "answer": 11,
+          "explanation": "Gange før pluss: 2 · 3 = 6. Så 5 + 6 = 11."
+        },
+        {
+          "question": "Løs likningen: 5x − 18 = 12",
+          "answer": 6,
+          "explanation": "Legg til 18: 5x = 30. Del på 5: x = 6."
+        },
+        {
+          "question": "Regn ut: 8,15 + 4,75",
+          "answer": "12,9",
+          "explanation": "Sett kommaene under hverandre: 8,15 + 4,75 = 12,9."
+        },
+        {
+          "question": "En skrivebok koster 860 kr. På salg er prisen satt ned med 30 %. Hva koster den nå?",
+          "answer": 602,
+          "unit": "kr",
+          "explanation": "30 % av 860 er 258. 860 − 258 = 602 kr."
+        },
+        {
+          "question": "Et rektangel er 17 cm langt og 5 cm bredt. Hva er arealet?",
+          "answer": 85,
+          "unit": "cm²",
+          "explanation": "Areal = lengde · bredde = 17 · 5 = 85 cm²."
+        },
+        {
+          "question": "Hva er gjennomsnittet av 24, 20, 16 og 12?",
+          "answer": 18,
+          "explanation": "Summen er 72. Det er 4 tall: 72 : 4 = 18."
+        }
+      ]
+    },
+    "2027-01-09": {
+      "simo": [
+        {
+          "question": "Hva er 4 · 4?",
+          "answer": 16,
+          "explanation": "4 · 4 = 16. Tips: 4 · 2 = 8, og det dobbelte er 16."
+        },
+        {
+          "question": "Hvilket tall mangler? 8 · ? = 72",
+          "answer": 9,
+          "explanation": "8 · 9 = 72, så tallet som mangler er 9."
+        },
+        {
+          "question": "Hva er 28 : 4?",
+          "answer": 7,
+          "explanation": "4 · 7 = 28, så 28 : 4 = 7."
+        },
+        {
+          "question": "Hva er 723 + 572?",
+          "answer": 1295,
+          "explanation": "723 + 500 = 1223, og 1223 + 72 = 1295."
+        },
+        {
+          "question": "Hva er 811 − 475?",
+          "answer": 336,
+          "explanation": "811 − 400 = 411, og 411 − 75 = 336."
+        },
+        {
+          "question": "Hva er 45 · 8?",
+          "answer": 360,
+          "explanation": "40 · 8 = 320 og 5 · 8 = 40. 320 + 40 = 360."
+        },
+        {
+          "question": "Hvor mange centimeter er 3 meter?",
+          "answer": 300,
+          "unit": "cm",
+          "explanation": "1 meter = 100 cm, så 3 meter = 300 cm."
+        },
+        {
+          "question": "En sekk koster 349 kr. Hvor mye koster 4 stykker?",
+          "answer": 1396,
+          "unit": "kr",
+          "explanation": "4 · 349: 4 · 340 = 1360 og 4 · 9 = 36. Til sammen 1396 kr."
+        },
+        {
+          "question": "3 barn deler 18 klistremerker likt. Hvor mange får hvert barn?",
+          "answer": 6,
+          "explanation": "18 : 3 = 6, fordi 3 · 6 = 18."
+        },
+        {
+          "question": "Rund av 2388 til nærmeste hundrer.",
+          "answer": 2400,
+          "explanation": "De to siste sifrene er 88, og 50 eller mer runder opp. Det blir 2400."
+        }
+      ],
+      "aurora": [
+        {
+          "question": "Regn ut: 1/2 − 1/6",
+          "answer": "1/3",
+          "input": "text",
+          "accept": [
+            "2/6"
+          ],
+          "explanation": "Felles nevner 6: 1/2 = 3/6 og 1/6 = 1/6. 3/6 − 1/6 = 2/6 = 1/3."
+        },
+        {
+          "question": "Hva er 7/8 av 88?",
+          "answer": 77,
+          "explanation": "1/8 av 88 er 11. Da er 7/8 lik 7 · 11 = 77."
+        },
+        {
+          "question": "Hva er 30 % av 460?",
+          "answer": 138,
+          "explanation": "10 % av 460 er 46, så 30 % er 3 · 46 = 138."
+        },
+        {
+          "question": "Regn ut: 10 − 21",
+          "answer": -11,
+          "explanation": "21 er 11 mer enn 10, så svaret blir 11 under null: −11."
+        },
+        {
+          "question": "Regn ut: 8 + 7 · 6",
+          "answer": 50,
+          "explanation": "Gange før pluss: 7 · 6 = 42. Så 8 + 42 = 50."
+        },
+        {
+          "question": "Løs likningen: 6x + 29 = 89",
+          "answer": 10,
+          "explanation": "Trekk fra 29: 6x = 60. Del på 6: x = 10."
+        },
+        {
+          "question": "Regn ut: 1,56 + 4,32",
+          "answer": "5,88",
+          "explanation": "Sett kommaene under hverandre: 1,56 + 4,32 = 5,88."
+        },
+        {
+          "question": "Aurora går på ski og holder 12 km i timen. Hvor langt kommer hun på 4 timer og 30 minutter?",
+          "answer": "54",
+          "unit": "km",
+          "explanation": "4 timer: 12 · 4 = 48 km. En halv time: 6 km. Til sammen 54 km."
+        },
+        {
+          "question": "To vinkler i en trekant er 33° og 28°. Hvor stor er den tredje vinkelen?",
+          "answer": 119,
+          "unit": "°",
+          "explanation": "Vinklene i en trekant er til sammen 180°. 180 − 33 − 28 = 119°."
+        },
+        {
+          "question": "Hvilket tall kommer etter? 3, 6, 12, 24, ?",
+          "answer": 48,
+          "explanation": "Hvert tall er 2 ganger det forrige. 24 · 2 = 48."
+        }
+      ]
+    },
+    "2027-01-10": {
+      "simo": [
+        {
+          "question": "Hvilket tall mangler? 9 · ? = 81",
+          "answer": 9,
+          "explanation": "9 · 9 = 81, så tallet som mangler er 9."
+        },
+        {
+          "question": "Hva er 28 : 7?",
+          "answer": 4,
+          "explanation": "7 · 4 = 28, så 28 : 7 = 4."
+        },
+        {
+          "question": "Hva er 846 + 275?",
+          "answer": 1121,
+          "explanation": "846 + 200 = 1046, og 1046 + 75 = 1121."
+        },
+        {
+          "question": "Hva er 823 − 185?",
+          "answer": 638,
+          "explanation": "823 − 100 = 723, og 723 − 85 = 638."
+        },
+        {
+          "question": "Hva er 29 · 4?",
+          "answer": 116,
+          "explanation": "20 · 4 = 80 og 9 · 4 = 36. 80 + 36 = 116."
+        },
+        {
+          "question": "Hvor mange gram er 6 kilo?",
+          "answer": 6000,
+          "unit": "g",
+          "explanation": "1 kg = 1000 g, så 6 kg = 6000 g."
+        },
+        {
+          "question": "Klokka er 11.00. Gymtimen varer i 40 minutter. Når slutter gymtimen?",
+          "answer": "11.40",
+          "accept": [
+            "11:40"
+          ],
+          "explanation": "11.00 + 40 minutter = 11.40."
+        },
+        {
+          "question": "En pakke fargeblyanter koster 89 kr. Hvor mye koster 3 stykker?",
+          "answer": 267,
+          "unit": "kr",
+          "explanation": "3 · 89: 3 · 80 = 240 og 3 · 9 = 27. Til sammen 267 kr."
+        },
+        {
+          "question": "Det er 6 pakker med 7 skrivebøker i hver. Hvor mange skrivebøker er det til sammen?",
+          "answer": 42,
+          "explanation": "6 · 7 = 42 skrivebøker."
+        },
+        {
+          "question": "Hvilket tall kommer etter? 16, 41, 66, 91, ?",
+          "answer": 116,
+          "explanation": "Tallene øker med 25 hver gang. 91 + 25 = 116."
+        }
+      ],
+      "aurora": [
+        {
+          "question": "Regn ut: 8/9 − 1/3",
+          "answer": "5/9",
+          "input": "text",
+          "explanation": "Felles nevner 9: 8/9 = 8/9 og 1/3 = 3/9. 8/9 − 3/9 = 5/9."
+        },
+        {
+          "question": "Hva er 2/3 av 27?",
+          "answer": 18,
+          "explanation": "1/3 av 27 er 9. Da er 2/3 lik 2 · 9 = 18."
+        },
+        {
+          "question": "Hva er 25 % av 120?",
+          "answer": 30,
+          "explanation": "25 % er en firedel. 120 · 25 : 100 = 30."
+        },
+        {
+          "question": "Regn ut: −10 + 15",
+          "answer": 5,
+          "explanation": "Start på −10 og gå 15 steg opp på tallinja. Da havner du på 5."
+        },
+        {
+          "question": "Regn ut: (9 + 6) · 2",
+          "answer": 30,
+          "explanation": "Parentes først: 9 + 6 = 15. Så 15 · 2 = 30."
+        },
+        {
+          "question": "Løs likningen: 7x + 10 = 108",
+          "answer": 14,
+          "explanation": "Trekk fra 10: 7x = 98. Del på 7: x = 14."
+        },
+        {
+          "question": "Skriv 0,05 som prosent.",
+          "answer": 5,
+          "unit": "%",
+          "explanation": "0,05 = 5/100 = 5 %."
+        },
+        {
+          "question": "Aurora går på ski og holder 8 km i timen. Hvor langt kommer hun på 3 timer og 30 minutter?",
+          "answer": "28",
+          "unit": "km",
+          "explanation": "3 timer: 8 · 3 = 24 km. En halv time: 4 km. Til sammen 28 km."
+        },
+        {
+          "question": "Et rektangel er 5 m langt og 20 m bredt. Hva er omkretsen?",
+          "answer": 50,
+          "unit": "m",
+          "explanation": "Omkrets = 5 + 20 + 5 + 20 = 2 · 25 = 50 m."
+        },
+        {
+          "question": "Hva er gjennomsnittet av 25, 27, 13 og 27?",
+          "answer": 23,
+          "explanation": "Summen er 92. Det er 4 tall: 92 : 4 = 23."
+        }
+      ]
+    }
+  }
+}
